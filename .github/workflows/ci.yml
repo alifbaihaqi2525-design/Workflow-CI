@@ -36,7 +36,7 @@ jobs:
 
       - name: Run mlflow project
         run: |
-          mlflow run MLProject_Folder --no-conda
+          mlflow run MLProject_Folder --env-manager local
 
       - name: Get latest MLflow run_id
         id: get_run
